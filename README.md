@@ -14,7 +14,6 @@ A solução abrange autenticação JWT, operações CRUD para produtos e gerenci
 ## Autor
 
 - Desenvolvido por: **Pedro Renan**
-- Função: Criador e mantenedor do projeto
 
 ---
 
@@ -86,7 +85,7 @@ A solução abrange autenticação JWT, operações CRUD para produtos e gerenci
 1. Clonar o repositório:
 
 ```bash
-git clone https://github.com/raphimw2e/digital-store-backend.git
+git clone https://github.com/Error-710/projeto-backend-gtech.git
 cd digital-store-backend
 ```
 
@@ -132,16 +131,6 @@ npm test
 - Adicionar validação de entrada e sanitização de dados
 - Implementar tratamento robusto de erros e logs
 - Versionar a API (ex.: `/api/v1`)
-
----
-
-## Melhorias Futuras
-
-- Upload de imagens de produtos
-- Integração com gateways de pagamento
-- Filtragem avançada e paginação de recursos
-- Dashboard administrativo
-- Deploy em container Docker / Kubernetes
 
 ---
 
